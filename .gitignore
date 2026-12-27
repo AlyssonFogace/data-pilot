@@ -1,0 +1,20 @@
+# Segredos e variáveis de ambiente (NUNCA versionar .env)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Ambientes virtuais e caches Python
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Arquivos temporários de sistema e IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
